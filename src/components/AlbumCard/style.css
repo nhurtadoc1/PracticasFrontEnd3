@@ -1,0 +1,57 @@
+.whole {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+}
+
+.button {
+  display: flex;
+  background-color: #FFFFFF;
+  border: none;
+  color: black;
+  padding: 15px 32px;
+  gap: 12px;
+  align-items: center;
+  text-decoration: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #DDDDDD;
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.fav {
+  display: flex;
+  border: none;
+  color: black;
+  padding: 3px 7px;
+  text-decoration: none;
+  font-size: 16px;
+  cursor: pointer;
+  justify-content: center;
+  align-items: center;
+  align-self: stretch;
+}
+
+.fav.inactive {
+  background-color: #FFFFFF;
+}
+
+.fav.inactive:hover {
+  background-color: #FFFF00;
+}
+
+.fav.active {
+  background-color: #FFFF00;
+}
+
+.fav.active:hover {
+  background-color: #DDDDDD;
+}
